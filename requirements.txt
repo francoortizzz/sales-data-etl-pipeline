@@ -1,0 +1,3 @@
+# Este proyecto usa solo la biblioteca estandar de Python (csv, pathlib).
+# No requiere dependencias externas por ahora.
+# Proximas dependencias previstas: controlador de PostgreSQL y pytest.
