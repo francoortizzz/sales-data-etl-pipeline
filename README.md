@@ -49,7 +49,7 @@ sales-data-etl-pipeline/
 ## Cómo ejecutarlo
 
 ```bash
-git clone https://github.com/TU_USUARIO/sales-data-etl-pipeline.git
+git clone https://github.com/francoortizzz/sales-data-etl-pipeline.git
 cd sales-data-etl-pipeline
 
 python -m venv .venv
